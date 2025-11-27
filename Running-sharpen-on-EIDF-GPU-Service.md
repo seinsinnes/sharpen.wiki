@@ -119,7 +119,7 @@ ulimit -s 16384
 mv sharpened.pgm /mnt/ceph/.
 
 ```
-which runs the executable, then moves the output file to the PV.  For this exercise, it was found the default 8MB stack size had to be doubled. The script can also be used to stage data to the image and/or `make` the binary before executing the binary.  
+which runs the executable, then moves the output file to the PV.  For this exercise, it was found the default 8MB stack size had to be doubled. The script can also be used to stage data to the image and/or `make` the binary before executing the binary. Make sure to set the permissions on the script to be executable.
 
 ## Build the Docker image
 
