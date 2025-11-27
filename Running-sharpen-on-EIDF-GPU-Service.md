@@ -128,6 +128,8 @@ Navigate to the directory containing your Dockerfile and run the following comma
 docker build -t my-sharpen-app .
 ```
 
+The docker daemon needs to be running. On MacOS the easiest way to ensure that is to start the docker desktop app. 
+
 ## Publish your docker image.
 
 Publishing your Docker image involves pushing it to a container registry.  For this example, we shall use the Docker Hub.  To create your own Docker Hub account, visit: https://app.docker.com/signup
